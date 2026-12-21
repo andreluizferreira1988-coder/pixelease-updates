@@ -1,1 +1,8 @@
-{"version":"0.6.0","alpha":"0.6","variant":"oficial","zxpUrl":"https://github.com/andreluizferreira1988-coder/pixelease-updates/releases/download/alpha-0.6/PixelEase_Alpha_0.6_instalador.zxp","sha256":"5eb12bba587d9dca4be6402bb28318a3634e18b2fe4fe5392ea9be0336036ffc","changelog":"PixelEase Alpha 0.6 dual-host Premiere e After funcoes iguais, original intacta, atualizacao a prova de falha. Parte chata feita facil, criatividade continua sua."}
+{
+  "version": "0.14.0",
+  "alpha": "0.14",
+  "variant": "oficial",
+  "zxpUrl": "https://github.com/andreluizferreira1988-coder/pixelease-updates/releases/download/alpha-0.14/PixelEase_Alpha_0.14_instalador.zxp",
+  "sha256": "8909c17212f4fe446a1d206f1d0bd63bbf67d66bf4b8b916f1c62639bd3cd7e5",
+  "changelog": "PixelEase Alpha 0.14 - atualizacao leve (sem baixar o modelo de novo): a pasta modelos/ instalada pelo EXE completo e preservada na troca; se faltar, erro claro pedindo o EXE completo, nada alterado. Onboarding, biblioteca 36 e Transcrever primeiro mantidos. Parte chata feita facil, criatividade continua sua."
+}
