@@ -1,8 +1,8 @@
 {
-  "version": "0.21.0",
-  "alpha": "0.21",
+  "version": "0.22.0",
+  "alpha": "0.22",
   "variant": "oficial",
-  "zxpUrl": "https://github.com/andreluizferreira1988-coder/pixelease-updates/releases/download/alpha-0.21/PixelEase_Alpha_0.21_instalador.zxp",
-  "sha256": "42c095801a4a00db7ae8d97b6dbfc63edc2919168f202ec8e605bef6da78b372",
-  "changelog": "PixelEase Alpha 0.21 - biblioteca local dos .mogrt enviados (busca automatica nas pastas conhecidas, catalogo por nome, modelo local editavel por frase/estilo, nenhum arquivo de terceiro no instalador), legenda talking head grande no meio com escadinha e destaque grandao, transform normalizado (rotacao zero/centro/escala), SFX audivel por frase, moldes todos desligados e titulo animado. Pacote leve preserva modelo."
+  "zxpUrl": "https://github.com/andreluizferreira1988-coder/pixelease-updates/releases/download/alpha-0.22/PixelEase_Alpha_0.22_instalador.zxp",
+  "sha256": "4c39591c23677cb1029f21b60e3fd5c7f18cfd4b52746987d9ea509006b5ffe1",
+  "changelog": "PixelEase Alpha 0.22 - correcao raiz bundle is not defined (pacote da aplicacao com escopo garantido), legenda local/modelos enviados grande no meio escadinha editavel, clique na entrada e digitacao no destaque de cada legenda no tempo certo audivel, zoom discreto garantido quando ligado, moldes todos desligados e titulo animado. Pacote leve preserva modelo."
 }
