@@ -1,8 +1,8 @@
 {
-  "version": "0.15.0",
-  "alpha": "0.15",
+  "version": "0.16.0",
+  "alpha": "0.16",
   "variant": "oficial",
-  "zxpUrl": "https://github.com/andreluizferreira1988-coder/pixelease-updates/releases/download/alpha-0.15/PixelEase_Alpha_0.15_instalador.zxp",
-  "sha256": "5ca68834a109cab7d30911f9649cb5e378c9adca387d078e599056a327594fcf",
-  "changelog": "PixelEase Alpha 0.15 - fluxo certo: Transcrever topo, Frases e destaques logo depois (corrigir, dividir/juntar, subir/descer, destaque amarelo ao clicar), Corte, Legenda presets/Custom, Som/zoom opcionais, Revisar so ativados, Iniciar/Fazer magica. Legenda NATIVA rapida na posicao da transcricao (faixa Premiere/texto After, .mogrt do usuario opcional); overlay quadro a quadro so fallback declarado e otimizado. Pacote leve preserva modelo."
+  "zxpUrl": "https://github.com/andreluizferreira1988-coder/pixelease-updates/releases/download/alpha-0.16/PixelEase_Alpha_0.16_instalador.zxp",
+  "sha256": "f0c8ff7ff1954de1d4b0b076e6e9c30937aa8e441ef7ae0811f0c19d8055a7dc",
+  "changelog": "PixelEase Alpha 0.16 - varredura: edicao manual de Frases preservada (texto/dividir/juntar/subir-descer/destaque) ao recalcular plano; progresso/cancelar/erro na tela Transcrever; onboarding na ordem do fluxo com Frases; faixa SRT nativa conferida e declarada texto simples sem destaque/kit (destaque so Overlay/After); After sem duplicar destaque, com wrap e respiro; .mogrt com texto aplicado quando aceita e resto no SRT; Revisar so ativados; PT/EN dinamicos; zoom fora do overlay; pacote leve preserva modelo (instalar pelo EXE/updater, .zxp direto apaga modelos/)."
 }
