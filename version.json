@@ -1,8 +1,8 @@
 {
-  "version": "0.18.0",
-  "alpha": "0.18",
+  "version": "0.19.0",
+  "alpha": "0.19",
   "variant": "oficial",
-  "zxpUrl": "https://github.com/andreluizferreira1988-coder/pixelease-updates/releases/download/alpha-0.18/PixelEase_Alpha_0.18_instalador.zxp",
-  "sha256": "8b88cbfcf944162be3bace53378d7299eb9bdd70aea6f3502413b5cb0ae5a3f1",
-  "changelog": "PixelEase Alpha 0.18 - legenda principal vira MOGRT animado por frase na timeline (template de legenda ja instalado no Premiere, descoberto por familia do estilo; modelo .mogrt do usuario em todas as frases), texto editavel via JSON conferido, sem render overlay; SRT so acompanhamento ou fallback declarado. SFX audivel (ganho corrigido) conferido na faixa e desmutado, contador junto. Zoom escala por matchName AE.ADBE Motion PT/EN em todos os segmentos, com leitura de volta; erro visivel se MOGRT/SFX/zoom nao aplicarem. Pacote leve preserva modelo (instalar pelo EXE/updater, .zxp direto apaga modelos/)."
+  "zxpUrl": "https://github.com/andreluizferreira1988-coder/pixelease-updates/releases/download/alpha-0.19/PixelEase_Alpha_0.19_instalador.zxp",
+  "sha256": "26dea804d1356d0313cf42b2c337b06ed7c8ff00df6fa40ff6940b18e9f5daa1",
+  "changelog": "PixelEase Alpha 0.19 - fim do SRT de novo: importMGT corrigido (ticks string exata, faixa de audio valida desbloqueada), descoberta ampla de template (Roaming Common, Essential Graphics, Premiere com/sem ano e sem Pro), copia local do template com texto de cada frase gravado nela (baked definition/project, template ppro nao grava texto via script), diagnostico visivel template/candidatos/colocadas/texto/erro, SRT nunca sozinho (so checkbox explicito, estado antigo migra p/ MOGRT). SFX com pico do stem medido e faixa/mute conferidos; zoom em tempo do clipe com objeto Time e piso de escala 1.10. Pacote leve preserva modelo (instalar pelo EXE/updater, .zxp direto apaga modelos/)."
 }
