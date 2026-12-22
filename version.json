@@ -1,8 +1,8 @@
 {
-  "version": "0.17.0",
-  "alpha": "0.17",
+  "version": "0.18.0",
+  "alpha": "0.18",
   "variant": "oficial",
-  "zxpUrl": "https://github.com/andreluizferreira1988-coder/pixelease-updates/releases/download/alpha-0.17/PixelEase_Alpha_0.17_instalador.zxp",
-  "sha256": "73bca0690455ee5e46fcd6c1dc17d6fef619bd6555c354cb9478a576425b2302",
-  "changelog": "PixelEase Alpha 0.17 - correcao do erro real no Premiere: corte sem extract/targeting do QE (que nao confirmava e nao cortava). Agora razor por faixa nas fronteiras, remocao dos trechos e remontagem deslocando os clipes restantes, tudo conferido relendo a timeline; J-cut com audio entrando antes do video; legenda SRT criada depois dos cortes no tempo certo; zoom/SFX apos a remontagem; pacote leve preserva modelo (instalar pelo EXE/updater, .zxp direto apaga modelos/)."
+  "zxpUrl": "https://github.com/andreluizferreira1988-coder/pixelease-updates/releases/download/alpha-0.18/PixelEase_Alpha_0.18_instalador.zxp",
+  "sha256": "8b88cbfcf944162be3bace53378d7299eb9bdd70aea6f3502413b5cb0ae5a3f1",
+  "changelog": "PixelEase Alpha 0.18 - legenda principal vira MOGRT animado por frase na timeline (template de legenda ja instalado no Premiere, descoberto por familia do estilo; modelo .mogrt do usuario em todas as frases), texto editavel via JSON conferido, sem render overlay; SRT so acompanhamento ou fallback declarado. SFX audivel (ganho corrigido) conferido na faixa e desmutado, contador junto. Zoom escala por matchName AE.ADBE Motion PT/EN em todos os segmentos, com leitura de volta; erro visivel se MOGRT/SFX/zoom nao aplicarem. Pacote leve preserva modelo (instalar pelo EXE/updater, .zxp direto apaga modelos/)."
 }
