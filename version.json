@@ -1,8 +1,8 @@
 {
-  "version": "0.19.0",
-  "alpha": "0.19",
+  "version": "0.21.0",
+  "alpha": "0.21",
   "variant": "oficial",
-  "zxpUrl": "https://github.com/andreluizferreira1988-coder/pixelease-updates/releases/download/alpha-0.19/PixelEase_Alpha_0.19_instalador.zxp",
-  "sha256": "26dea804d1356d0313cf42b2c337b06ed7c8ff00df6fa40ff6940b18e9f5daa1",
-  "changelog": "PixelEase Alpha 0.19 - fim do SRT de novo: importMGT corrigido (ticks string exata, faixa de audio valida desbloqueada), descoberta ampla de template (Roaming Common, Essential Graphics, Premiere com/sem ano e sem Pro), copia local do template com texto de cada frase gravado nela (baked definition/project, template ppro nao grava texto via script), diagnostico visivel template/candidatos/colocadas/texto/erro, SRT nunca sozinho (so checkbox explicito, estado antigo migra p/ MOGRT). SFX com pico do stem medido e faixa/mute conferidos; zoom em tempo do clipe com objeto Time e piso de escala 1.10. Pacote leve preserva modelo (instalar pelo EXE/updater, .zxp direto apaga modelos/)."
+  "zxpUrl": "https://github.com/andreluizferreira1988-coder/pixelease-updates/releases/download/alpha-0.21/PixelEase_Alpha_0.21_instalador.zxp",
+  "sha256": "42c095801a4a00db7ae8d97b6dbfc63edc2919168f202ec8e605bef6da78b372",
+  "changelog": "PixelEase Alpha 0.21 - biblioteca local dos .mogrt enviados (busca automatica nas pastas conhecidas, catalogo por nome, modelo local editavel por frase/estilo, nenhum arquivo de terceiro no instalador), legenda talking head grande no meio com escadinha e destaque grandao, transform normalizado (rotacao zero/centro/escala), SFX audivel por frase, moldes todos desligados e titulo animado. Pacote leve preserva modelo."
 }
