@@ -1,8 +1,8 @@
 {
-  "version": "0.16.0",
-  "alpha": "0.16",
+  "version": "0.17.0",
+  "alpha": "0.17",
   "variant": "oficial",
-  "zxpUrl": "https://github.com/andreluizferreira1988-coder/pixelease-updates/releases/download/alpha-0.16/PixelEase_Alpha_0.16_instalador.zxp",
-  "sha256": "f0c8ff7ff1954de1d4b0b076e6e9c30937aa8e441ef7ae0811f0c19d8055a7dc",
-  "changelog": "PixelEase Alpha 0.16 - varredura: edicao manual de Frases preservada (texto/dividir/juntar/subir-descer/destaque) ao recalcular plano; progresso/cancelar/erro na tela Transcrever; onboarding na ordem do fluxo com Frases; faixa SRT nativa conferida e declarada texto simples sem destaque/kit (destaque so Overlay/After); After sem duplicar destaque, com wrap e respiro; .mogrt com texto aplicado quando aceita e resto no SRT; Revisar so ativados; PT/EN dinamicos; zoom fora do overlay; pacote leve preserva modelo (instalar pelo EXE/updater, .zxp direto apaga modelos/)."
+  "zxpUrl": "https://github.com/andreluizferreira1988-coder/pixelease-updates/releases/download/alpha-0.17/PixelEase_Alpha_0.17_instalador.zxp",
+  "sha256": "73bca0690455ee5e46fcd6c1dc17d6fef619bd6555c354cb9478a576425b2302",
+  "changelog": "PixelEase Alpha 0.17 - correcao do erro real no Premiere: corte sem extract/targeting do QE (que nao confirmava e nao cortava). Agora razor por faixa nas fronteiras, remocao dos trechos e remontagem deslocando os clipes restantes, tudo conferido relendo a timeline; J-cut com audio entrando antes do video; legenda SRT criada depois dos cortes no tempo certo; zoom/SFX apos a remontagem; pacote leve preserva modelo (instalar pelo EXE/updater, .zxp direto apaga modelos/)."
 }
