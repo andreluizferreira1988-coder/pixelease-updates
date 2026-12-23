@@ -1,8 +1,8 @@
 {
-  "version": "0.23.0",
-  "alpha": "0.23",
+  "version": "0.24.0",
+  "alpha": "0.24",
   "variant": "oficial",
-  "zxpUrl": "https://github.com/andreluizferreira1988-coder/pixelease-updates/releases/download/alpha-0.23/PixelEase_Alpha_0.23_instalador.zxp",
-  "sha256": "3b04827cdb649e24a63386c7d77365196e0d51318bc9e68c5ec848f6f54db2a6",
-  "changelog": "PixelEase Alpha 0.23 - SFX clique/digitacao colocado depois das legendas em faixa livre com clipe/ganho/fim conferidos, zoom pela API real do Premiere com fallback Transform, MOGRT so conta com texto visivel lido de volta (camada vazia nao e sucesso), moldes desligados e titulo animado. Pacote leve preserva modelo."
+  "zxpUrl": "https://github.com/andreluizferreira1988-coder/pixelease-updates/releases/download/alpha-0.24/PixelEase_Alpha_0.24_instalador.zxp",
+  "sha256": "4e6100f858a7b9037ac76af87b661e35b28963cf64c794414d7804cc45740e80",
+  "changelog": "PixelEase Alpha 0.24 - correcao Claude: MOGRT baked sem leitura conta colocada NAO conferida (conferir na tela), quebra de linha CRLF, 2 falhas seguidas, bake XML/JSON seguro, busca mogrt/ preservada no updater, SFX/voz filtros em arquivo, stem desta rodada, erro real na tela, retake/preco/J-cut/destaque/cortes/voz corrigidos, diag retorno overwriteClip/addTracks. Pacote leve preserva modelo."
 }
