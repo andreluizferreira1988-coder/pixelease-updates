@@ -1,8 +1,8 @@
 {
-  "version": "0.27.0",
-  "alpha": "0.27",
+  "version": "0.28.0",
+  "alpha": "0.28",
   "variant": "oficial",
-  "zxpUrl": "https://github.com/andreluizferreira1988-coder/pixelease-updates/releases/download/alpha-0.27/PixelEase_Alpha_0.27_instalador.zxp",
-  "sha256": "65552a56effa7764b29c861672bcb4e9d20bb42e75299e7d50e67210bd13a245",
-  "changelog": "PixelEase Alpha 0.27 - correcoes do Gemini auditadas e incorporadas com ajustes (SFX faltante declarado, updater/ZIP/redirect endurecidos, JSON ES3 rigoroso, stem so faixa pedida/clipe novo sem aceitar truncado), reauditoria Claude 0.24 + auditoria 0.25 + MOGRT proprios 0.26 e novas falhas corrigidas (QE so no clone, legenda/titulo conferidos item a item, original intacta por snapshot, sucesso parcial nomeado). 4 exemplos .mogrt proprios dentro, biblioteca vazia funciona, mogrt/ do usuario preservada. Candidato p/ teste real no Premiere/After."
+  "zxpUrl": "https://github.com/andreluizferreira1988-coder/pixelease-updates/releases/download/alpha-0.28/PixelEase_Alpha_0.28_instalador.zxp",
+  "sha256": "d36f29415b319a4435fa9637d1e21e4e9d27ffaf48d27e7d814bfb8343685022",
+  "changelog": "PixelEase Alpha 0.28 - contador de preco visual no modo principal (Premiere MOGRT proprio em passos conferidos; After texto editavel + slider/expressao lidos de volta), SRT de acompanhamento independente com parcial nomeado, updater preserva modelos/mogrt/sfx/fontes do usuario, LEIA-ME/.bat corrigidos. 4 exemplos .mogrt proprios dentro, mogrt/ do usuario preservada. Candidato p/ teste real no Premiere/After, PT e EN; sem prova no host ainda."
 }
