@@ -1,8 +1,8 @@
 {
-  "version": "0.25.0",
-  "alpha": "0.25",
+  "version": "0.26.0",
+  "alpha": "0.26",
   "variant": "oficial",
-  "zxpUrl": "https://github.com/andreluizferreira1988-coder/pixelease-updates/releases/download/alpha-0.25/PixelEase_Alpha_0.25_instalador.zxp",
-  "sha256": "69733ec735015071eacbd385d7a6ff02980b69a5aca2880202a9276372727fac",
-  "changelog": "PixelEase Alpha 0.25 - auditoria profunda da 0.24: importMGT so faixa de audio livre, QE so do clone, voz conferida antes de silenciar, bake type6/metadado/CRC, MogrtVisivel completo, legenda parcial nomeada, stem/import/clipe novo conferidos, zoom conferido, titulo com sequenceId/compId, updater com essenciais e preservacao mogrt sem symlink, painel sem liberar no timeout, silencio/cache/SFX/precos/vicios/dicionario/quantizacao corrigidos. Pasta mogrt/ p/ modelos do usuario, sem MOGRT de terceiro. Pacote leve preserva modelo e mogrt/."
+  "zxpUrl": "https://github.com/andreluizferreira1988-coder/pixelease-updates/releases/download/alpha-0.26/PixelEase_Alpha_0.26_instalador.zxp",
+  "sha256": "7a98b1c3043343053dd4ba0291997911423d6a5189e88788f36d5a2a799f53ae",
+  "changelog": "PixelEase Alpha 0.26 - 4 exemplos .mogrt PROPRIOS dentro do pacote (modelos-pixelease/: Escadinha Destaque, Pop Limpo, Slide Suave, Glow Neon), texto editavel, biblioteca vazia ja mostra e aplica; nenhum asset de terceiro; seus modelos seguem na pasta mogrt/ preservada. Candidato p/ teste real no Premiere/After."
 }
