@@ -1,8 +1,8 @@
 {
-  "version": "0.28.0",
-  "alpha": "0.28",
+  "version": "0.30.0",
+  "alpha": "0.30",
   "variant": "oficial",
-  "zxpUrl": "https://github.com/andreluizferreira1988-coder/pixelease-updates/releases/download/alpha-0.28/PixelEase_Alpha_0.28_instalador.zxp",
-  "sha256": "d36f29415b319a4435fa9637d1e21e4e9d27ffaf48d27e7d814bfb8343685022",
-  "changelog": "PixelEase Alpha 0.28 - contador de preco visual no modo principal (Premiere MOGRT proprio em passos conferidos; After texto editavel + slider/expressao lidos de volta), SRT de acompanhamento independente com parcial nomeado, updater preserva modelos/mogrt/sfx/fontes do usuario, LEIA-ME/.bat corrigidos. 4 exemplos .mogrt proprios dentro, mogrt/ do usuario preservada. Candidato p/ teste real no Premiere/After, PT e EN; sem prova no host ainda."
+  "zxpUrl": "https://github.com/andreluizferreira1988-coder/pixelease-updates/releases/download/alpha-0.30/PixelEase_Alpha_0.30_instalador.zxp",
+  "sha256": "b36d662b30fc5ca0fdec70286772eaf34c3ca761df24aa08b9ee13032c761e08",
+  "changelog": "PixelEase Alpha 0.30 - agilidade (cache de previa/resultado/transcricao, fila com progresso/cancelar/continuar do checkpoint, Whisper com teto de threads), diagnostico causa+conserto copiavel, autoteste na primeira abertura, recuperacao de estado corrompido, rollback conferido, registro de erros opt-in com envio preparado. Legenda MOGRT/nativa editavel, 12 MOGRT proprios dentro, moldes nascem desligados, original intacta. .zxp leve: exige instalacao previa completa (modelos/ preservada pelo updater); COMPLETO so no Drive. Candidato p/ teste real no Premiere/After, PT e EN; sem prova no host ainda."
 }
