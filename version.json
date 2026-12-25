@@ -1,8 +1,8 @@
 {
-  "version": "0.26.0",
-  "alpha": "0.26",
+  "version": "0.27.0",
+  "alpha": "0.27",
   "variant": "oficial",
-  "zxpUrl": "https://github.com/andreluizferreira1988-coder/pixelease-updates/releases/download/alpha-0.26/PixelEase_Alpha_0.26_instalador.zxp",
-  "sha256": "7a98b1c3043343053dd4ba0291997911423d6a5189e88788f36d5a2a799f53ae",
-  "changelog": "PixelEase Alpha 0.26 - 4 exemplos .mogrt PROPRIOS dentro do pacote (modelos-pixelease/: Escadinha Destaque, Pop Limpo, Slide Suave, Glow Neon), texto editavel, biblioteca vazia ja mostra e aplica; nenhum asset de terceiro; seus modelos seguem na pasta mogrt/ preservada. Candidato p/ teste real no Premiere/After."
+  "zxpUrl": "https://github.com/andreluizferreira1988-coder/pixelease-updates/releases/download/alpha-0.27/PixelEase_Alpha_0.27_instalador.zxp",
+  "sha256": "65552a56effa7764b29c861672bcb4e9d20bb42e75299e7d50e67210bd13a245",
+  "changelog": "PixelEase Alpha 0.27 - correcoes do Gemini auditadas e incorporadas com ajustes (SFX faltante declarado, updater/ZIP/redirect endurecidos, JSON ES3 rigoroso, stem so faixa pedida/clipe novo sem aceitar truncado), reauditoria Claude 0.24 + auditoria 0.25 + MOGRT proprios 0.26 e novas falhas corrigidas (QE so no clone, legenda/titulo conferidos item a item, original intacta por snapshot, sucesso parcial nomeado). 4 exemplos .mogrt proprios dentro, biblioteca vazia funciona, mogrt/ do usuario preservada. Candidato p/ teste real no Premiere/After."
 }
