@@ -1,8 +1,8 @@
 {
-  "version": "0.30.0",
-  "alpha": "0.30",
+  "version": "0.31.0",
+  "alpha": "0.31",
   "variant": "oficial",
-  "zxpUrl": "https://github.com/andreluizferreira1988-coder/pixelease-updates/releases/download/alpha-0.30/PixelEase_Alpha_0.30_instalador.zxp",
-  "sha256": "b36d662b30fc5ca0fdec70286772eaf34c3ca761df24aa08b9ee13032c761e08",
-  "changelog": "PixelEase Alpha 0.30 - agilidade (cache de previa/resultado/transcricao, fila com progresso/cancelar/continuar do checkpoint, Whisper com teto de threads), diagnostico causa+conserto copiavel, autoteste na primeira abertura, recuperacao de estado corrompido, rollback conferido, registro de erros opt-in com envio preparado. Legenda MOGRT/nativa editavel, 12 MOGRT proprios dentro, moldes nascem desligados, original intacta. .zxp leve: exige instalacao previa completa (modelos/ preservada pelo updater); COMPLETO so no Drive. Candidato p/ teste real no Premiere/After, PT e EN; sem prova no host ainda."
+  "zxpUrl": "https://github.com/andreluizferreira1988-coder/pixelease-updates/releases/download/alpha-0.31/PixelEase_Alpha_0.31_instalador.zxp",
+  "sha256": "203cb998d08a09cbd409ea11f7a64166d94e86535111be3530ed97a7f179aee1",
+  "changelog": "PixelEase Alpha 0.31 - correcoes Jest/Kaggle sobre a 0.30 (updater/agilidade/editorial/local-assets), leve preserva modelos/mogrt/sfx/fontes do usuario, 12 MOGRT proprios + 25 SFX CC0 + 26 fontes OFL dentro, COMPLETO offline so no Drive. Candidato p/ teste real no Premiere/After PT e EN; sem prova no host ainda."
 }
