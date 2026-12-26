@@ -1,8 +1,8 @@
 {
-  "version": "0.31.0",
-  "alpha": "0.31",
+  "version": "0.32.0",
+  "alpha": "0.32",
   "variant": "oficial",
-  "zxpUrl": "https://github.com/andreluizferreira1988-coder/pixelease-updates/releases/download/alpha-0.31/PixelEase_Alpha_0.31_instalador.zxp",
-  "sha256": "203cb998d08a09cbd409ea11f7a64166d94e86535111be3530ed97a7f179aee1",
-  "changelog": "PixelEase Alpha 0.31 - correcoes Jest/Kaggle sobre a 0.30 (updater/agilidade/editorial/local-assets), leve preserva modelos/mogrt/sfx/fontes do usuario, 12 MOGRT proprios + 25 SFX CC0 + 26 fontes OFL dentro, COMPLETO offline so no Drive. Candidato p/ teste real no Premiere/After PT e EN; sem prova no host ainda."
+  "zxpUrl": "https://github.com/andreluizferreira1988-coder/pixelease-updates/releases/download/alpha-0.32/PixelEase_Alpha_0.32_instalador.zxp",
+  "sha256": "ce4e169ff42684fdac76a353be6cc8253a47d5e91e3fdda78dd22710d280a33e",
+  "changelog": "PixelEase Alpha 0.32 - previa fiel sem sucesso falso sobre a 0.31 (previa nao se compara consigo mesma; fidelidade so apos aplicar e conferir no host), leve preserva modelos/mogrt/sfx/fontes do usuario, 12 MOGRT proprios + 25 SFX CC0 + 26 fontes OFL dentro, COMPLETO offline so no Drive. Candidato p/ teste real no Premiere/After PT e EN; sem prova no host ainda."
 }
