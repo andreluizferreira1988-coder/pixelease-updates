@@ -1,8 +1,8 @@
 {
-  "version": "0.32.0",
-  "alpha": "0.32",
+  "version": "0.33.0",
+  "alpha": "0.33",
   "variant": "oficial",
-  "zxpUrl": "https://github.com/andreluizferreira1988-coder/pixelease-updates/releases/download/alpha-0.32/PixelEase_Alpha_0.32_instalador.zxp",
-  "sha256": "ce4e169ff42684fdac76a353be6cc8253a47d5e91e3fdda78dd22710d280a33e",
-  "changelog": "PixelEase Alpha 0.32 - previa fiel sem sucesso falso sobre a 0.31 (previa nao se compara consigo mesma; fidelidade so apos aplicar e conferir no host), leve preserva modelos/mogrt/sfx/fontes do usuario, 12 MOGRT proprios + 25 SFX CC0 + 26 fontes OFL dentro, COMPLETO offline so no Drive. Candidato p/ teste real no Premiere/After PT e EN; sem prova no host ainda."
+  "zxpUrl": "https://github.com/andreluizferreira1988-coder/pixelease-updates/releases/download/alpha-0.33/PixelEase_Alpha_0.33_instalador.zxp",
+  "sha256": "21effde03450272325e9b22aa7a1ca9d639270d02e61e4228ad05b09722ae90f",
+  "changelog": "PixelEase Alpha 0.33 - Meus MOGRT 20+ com preview do thumb interno e selecao livre por projeto (1, 3, 6 ou quantos quiser, misturando padrao PixelEase e importados), estilos/kits por nicho fora da aba Legenda, estilo dinamico atras da pessoa Automatico/Manual/Desligado com calculo da cabeca p/ leitura e fallback honesto sem mascara conferida, After com mesmo plano de modelos. Leve preserva modelos/mogrt/importacoes; COMPLETO offline so no Drive. Candidato p/ teste real no Premiere/After PT e EN; sem prova no host ainda."
 }
