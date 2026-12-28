@@ -1,1 +1,9 @@
-{"alpha": "0.35", "changelog": "PixelEase Alpha 0.35 - padrao zona segura: headline em cima dentro da zona segura, rosto no meio, legenda embaixo sem cair em botoes/descricao, bordas proibidas, guia so no preview, moldes desligados apertam a zona, atras da pessoa respeita topo/base com fallback honesto sem motor. Leve preserva modelos/mogrt/importacoes; COMPLETO offline so no Drive. Sem prova no host ainda.", "sha256": "ad88a56ed986cbed29b2a64722aaf7bf19824870d2054e99fabff44c6b1d2911", "variant": "oficial", "version": "0.35.0", "zxpUrl": "https://github.com/andreluizferreira1988-coder/pixelease-updates/releases/download/alpha-0.35/PixelEase_Alpha_0.35_instalador.zxp"}
+{
+  "version": "0.37.0",
+  "alpha": "0.37",
+  "variant": "oficial",
+  "panelUrl": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelease-updates/main/PixelEase_Alpha_0.37_painel.zip",
+  "panelSha256": "05d24f1082ad79e0f8f4fa4afb4d0de4fe4d3629184378c825e5a30c705e186f",
+  "panelBytes": 2208645,
+  "changelog": "Alpha 0.37: atualizacao direto dentro do painel (sem .zxp), painel responsivo a qualquer tamanho, Meus MOGRT no topo da aba Legenda e Organizar Projeto (pastas numeradas, previa e desfazer). Ainda sem prova no Premiere/After do Andre."
+}
