@@ -1,70 +1,9 @@
 {
-  "versao": "0.37.0",
-  "alpha": "0.37",
-  "panelUrl": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelease-updates/main/PixelEase_Alpha_0.37_painel.zip",
-  "panelSha256": "05d24f1082ad79e0f8f4fa4afb4d0de4fe4d3629184378c825e5a30c705e186f",
-  "panelBytes": 2208645,
-  "completo": {
-    "versao": "0.37.0",
-    "tamanho": 260398511,
-    "sha256": "eeb372a692f7a130a3fd681f2bf886a191c9120f2cc2d4761b3e72dd7fef42e2",
-    "partes": [
-      {
-        "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelease-updates/main/PixelEase_Alpha_0.37_completo.zip.part01",
-        "tamanho": 24000000,
-        "sha256": "7f4c2e6b9f66eda416b9053818e68b656483149f5c22987e377f3a335a32e6e6"
-      },
-      {
-        "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelease-updates/main/PixelEase_Alpha_0.37_completo.zip.part02",
-        "tamanho": 24000000,
-        "sha256": "8539c03d577e497f3e7eb9cb9d96cfa7fac8692509966e41b11dbe7d495489f2"
-      },
-      {
-        "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelease-updates/main/PixelEase_Alpha_0.37_completo.zip.part03",
-        "tamanho": 24000000,
-        "sha256": "7f9c12e933b0421ce309eff4e61fcb5bf714ee2de580242512eceb71f4a2727c"
-      },
-      {
-        "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelease-updates/main/PixelEase_Alpha_0.37_completo.zip.part04",
-        "tamanho": 24000000,
-        "sha256": "81d2880b0f294c510b3c692519915007b06a1e8f54f66cdc1d4be187a82aa55d"
-      },
-      {
-        "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelease-updates/main/PixelEase_Alpha_0.37_completo.zip.part05",
-        "tamanho": 24000000,
-        "sha256": "8ed3fd2d1595169d7a75e98af47a50988222c7c6ea97fed762e9b28d8bd8a9f0"
-      },
-      {
-        "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelease-updates/main/PixelEase_Alpha_0.37_completo.zip.part06",
-        "tamanho": 24000000,
-        "sha256": "5ea61973a7052cbbde3ccf1923958d6cdcc6c9547e789516d6ef5d4bc19d1fd7"
-      },
-      {
-        "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelease-updates/main/PixelEase_Alpha_0.37_completo.zip.part07",
-        "tamanho": 24000000,
-        "sha256": "8675cbbed827471edbb864638d4fd503bca62ca449d4807d1eeb65a9100cdb30"
-      },
-      {
-        "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelease-updates/main/PixelEase_Alpha_0.37_completo.zip.part08",
-        "tamanho": 24000000,
-        "sha256": "22a2482ce79af59480a85dda29beb45a4bb9091d8183b2cdd187d514add73872"
-      },
-      {
-        "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelease-updates/main/PixelEase_Alpha_0.37_completo.zip.part09",
-        "tamanho": 24000000,
-        "sha256": "363343820719001210d066343f86797fb68479c577d5632a21df12ab20a1f3ab"
-      },
-      {
-        "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelease-updates/main/PixelEase_Alpha_0.37_completo.zip.part10",
-        "tamanho": 24000000,
-        "sha256": "60870b2f5cad20a20609acb15fe4d4c8494d40ddb12cf164d8cc0ecd09f3b5b1"
-      },
-      {
-        "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelease-updates/main/PixelEase_Alpha_0.37_completo.zip.part11",
-        "tamanho": 20398511,
-        "sha256": "1693eaad0f86ba570a54951074cebc44f1a5f66532adea3549af436237b9f781"
-      }
-    ]
-  },
-  "notas": "PixelEase Alpha 0.37 completa pelo Pixel Hub: painel+FFmpeg+Whisper+modelo+MOGRT/SFX/fontes em 11 partes <=24 MB com SHA e retomada. Atualizacao so painel."
+  "version": "0.41.0",
+  "alpha": "0.41",
+  "variant": "oficial",
+  "panelUrl": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelease-updates/main/PixelEase_Alpha_0.41_painel.zip",
+  "panelSha256": "a9d6fbcefb90609ff831fc9cb1bbcec290578262a1c1edb3a53f38cfd15675cc",
+  "panelBytes": 2237927,
+  "changelog": "Alpha 0.41: UI/UX reformulada, onboarding igual em 3 passos, 12 estilos de legenda MOGRT por expressao visiveis e selecionaveis, Meus MOGRT no topo da Legenda, numeros formatados (23:20h, R$ 4,50). Atualizacao direta por zip de painel, sem .zxp. Prova no Premiere/After do Andre pendente."
 }
