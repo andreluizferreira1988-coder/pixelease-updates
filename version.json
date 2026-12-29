@@ -1,11 +1,11 @@
 {
-  "name": "Alpha 0.58",
-  "version": "0.58.0",
-  "notes": "PixelEase Alpha 0.58: estado persistente entre hosts (Entendi/onboarding), onboarding novo padrao do pack, legenda MOGRT no Premiere (varredura Capsule, copia baked de reserva, retry sem sucesso falso) e erro MOGRT com categoria. Prova no PC pendente.",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelease-updates/main/PixelEase_Alpha_0.58_painel.zip",
-  "sha256": "ae152ad19fd11d39cf789753fc8a2cc90d851310975448dfc1ca27bc9a809cde",
-  "size": 3102961,
-  "panelUrl": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelease-updates/main/PixelEase_Alpha_0.58_painel.zip",
-  "panelSha256": "ae152ad19fd11d39cf789753fc8a2cc90d851310975448dfc1ca27bc9a809cde",
-  "panelBytes": 3102961
+  "name": "Alpha 0.59",
+  "version": "0.59.0",
+  "notes": "PixelEase Alpha 0.59: leitura real da composicao/sequencia (dimensoes/proporcao/fps/duracao/in-out/selecao Premiere+After sem assumir 1080x1920/30fps), overlay preservando proporcao, corte barra sem fps lido. Prova no PC pendente.",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelease-updates/main/PixelEase_Alpha_0.59_painel.zip",
+  "sha256": "18cc90bd7da9763732da59000b7ea5303e3cf67afe35a54f7025901945bde12b",
+  "size": 3104537,
+  "panelUrl": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelease-updates/main/PixelEase_Alpha_0.59_painel.zip",
+  "panelSha256": "18cc90bd7da9763732da59000b7ea5303e3cf67afe35a54f7025901945bde12b",
+  "panelBytes": 3104537
 }
