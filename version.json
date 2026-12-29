@@ -1,11 +1,11 @@
 {
-  "name": "Alpha 0.54",
-  "version": "0.54.0",
-  "notes": "PixelEase Alpha 0.54: revisao geral + logo vetor propria + sync legenda no frame, payload enxuto/log com teto, importMGT anti-orfao V+A, copia idempotente, fila evalScript, motor Groq opcional com chave do usuario e fallback interno. Prova no PC pendente.",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelease-updates/main/PixelEase_Alpha_0.54_painel.zip",
-  "sha256": "f64f5b736f3c2583ae5139894f3f67bf9f2e0d9d9c0c58b256b0db885eb83866",
-  "size": 3101807,
-  "panelUrl": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelease-updates/main/PixelEase_Alpha_0.54_painel.zip",
-  "panelSha256": "f64f5b736f3c2583ae5139894f3f67bf9f2e0d9d9c0c58b256b0db885eb83866",
-  "panelBytes": 3101807
+  "name": "Alpha 0.58",
+  "version": "0.58.0",
+  "notes": "PixelEase Alpha 0.58: estado persistente entre hosts (Entendi/onboarding), onboarding novo padrao do pack, legenda MOGRT no Premiere (varredura Capsule, copia baked de reserva, retry sem sucesso falso) e erro MOGRT com categoria. Prova no PC pendente.",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelease-updates/main/PixelEase_Alpha_0.58_painel.zip",
+  "sha256": "ae152ad19fd11d39cf789753fc8a2cc90d851310975448dfc1ca27bc9a809cde",
+  "size": 3102961,
+  "panelUrl": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelease-updates/main/PixelEase_Alpha_0.58_painel.zip",
+  "panelSha256": "ae152ad19fd11d39cf789753fc8a2cc90d851310975448dfc1ca27bc9a809cde",
+  "panelBytes": 3102961
 }
