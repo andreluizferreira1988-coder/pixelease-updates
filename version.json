@@ -1,11 +1,11 @@
 {
-  "name": "Alpha 0.59",
-  "version": "0.59.0",
-  "notes": "PixelEase Alpha 0.59: leitura real da composicao/sequencia (dimensoes/proporcao/fps/duracao/in-out/selecao Premiere+After sem assumir 1080x1920/30fps), overlay preservando proporcao, corte barra sem fps lido. Prova no PC pendente.",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelease-updates/main/PixelEase_Alpha_0.59_painel.zip",
-  "sha256": "18cc90bd7da9763732da59000b7ea5303e3cf67afe35a54f7025901945bde12b",
-  "size": 3104537,
-  "panelUrl": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelease-updates/main/PixelEase_Alpha_0.59_painel.zip",
-  "panelSha256": "18cc90bd7da9763732da59000b7ea5303e3cf67afe35a54f7025901945bde12b",
-  "panelBytes": 3104537
+  "name": "Alpha 0.60",
+  "version": "0.60.0",
+  "notes": "PixelEase Alpha 0.60: atualizador contra limite do GitHub (429/403) — canal raw sem api.github.com, retry com backoff respeitando Retry-After, cache no-store/cache-bust, espelho jsDelivr e mensagem clara. Leitura real da 0.59 preservada. Prova no PC pendente.",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelease-updates/main/PixelEase_Alpha_0.60_painel.zip",
+  "sha256": "ec7be5419662af8838c57c256a9e1c791e7d0e02b5c9e9559609748068121e96",
+  "size": 3107736,
+  "panelUrl": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelease-updates/main/PixelEase_Alpha_0.60_painel.zip",
+  "panelSha256": "ec7be5419662af8838c57c256a9e1c791e7d0e02b5c9e9559609748068121e96",
+  "panelBytes": 3107736
 }
