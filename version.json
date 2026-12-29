@@ -1,9 +1,9 @@
 {
-  "version": "0.41.0",
-  "alpha": "0.41",
+  "version": "0.43.0",
+  "alpha": "0.43",
   "variant": "oficial",
-  "panelUrl": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelease-updates/main/PixelEase_Alpha_0.41_painel.zip",
-  "panelSha256": "a9d6fbcefb90609ff831fc9cb1bbcec290578262a1c1edb3a53f38cfd15675cc",
-  "panelBytes": 2237927,
-  "changelog": "Alpha 0.41: UI/UX reformulada, onboarding igual em 3 passos, 12 estilos de legenda MOGRT por expressao visiveis e selecionaveis, Meus MOGRT no topo da Legenda, numeros formatados (23:20h, R$ 4,50). Atualizacao direta por zip de painel, sem .zxp. Prova no Premiere/After do Andre pendente."
+  "panelUrl": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelease-updates/main/PixelEase_Alpha_0.43_painel.zip",
+  "panelSha256": "b9c6967ec80d41f56a3a2ae0210ab0ec9bf26e218d3311ec9cf39255a0c225a9",
+  "panelBytes": 2773121,
+  "changelog": "Alpha 0.43: aviso de atualizacao uma vez so (mostrar registra, Entendi/Got it dispensa na versao alvo, reabrir nao repete; confirmacao pos-reinicio por comparacao de versao). Mantem Animacao de Texto 36, 12 MOGRT padrao + Meus MOGRT, transcricao/corte/J-cut, Premiere + After iguais. Atualizacao direta por zip de painel, sem .zxp. Prova no Premiere/After do Andre pendente."
 }
