@@ -1,11 +1,11 @@
 {
-  "name": "Alpha 0.61",
-  "version": "0.61.0",
-  "notes": "Legenda modelo: escada importMGT (audio valido -> -1) conferindo a timeline, transform/aparar nao conferidos nomeados sem remover frase. J-cut: desvincula A/V do clone antes do razor e religa pares. Novo: Desfazer ultima acao (apaga so a copia). Organizar preservado. Staging local, nao publicado; prova no host pendente.",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelease-updates/main/PixelEase_Alpha_0.61_painel.zip",
-  "sha256": "f53185ad7cbbd7f74a8c19b932531790323e744abfde30a6c956915daeddf42f",
-  "size": 3111824,
-  "panelUrl": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelease-updates/main/PixelEase_Alpha_0.61_painel.zip",
-  "panelSha256": "f53185ad7cbbd7f74a8c19b932531790323e744abfde30a6c956915daeddf42f",
-  "panelBytes": 3111824
+  "name": "Alpha 0.62",
+  "version": "0.62.0",
+  "notes": "Legenda: frase colocada com texto gravado nao e removida por transform/duracao do template animado (0/270); audio companheiro limpo. J-cut corta junto no audio tratado (lead preservado, sem truncar rabo). Staging, nao publicado; prova no host pendente.",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelease-updates/main/PixelEase_Alpha_0.62_painel.zip",
+  "sha256": "e6e0a2add6013a9896a3004e046a8bf1188ad962c3de6f6f371a3a5453cfa488",
+  "size": 3112620,
+  "panelUrl": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelease-updates/main/PixelEase_Alpha_0.62_painel.zip",
+  "panelSha256": "e6e0a2add6013a9896a3004e046a8bf1188ad962c3de6f6f371a3a5453cfa488",
+  "panelBytes": 3112620
 }
