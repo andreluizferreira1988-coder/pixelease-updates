@@ -1,11 +1,11 @@
 {
-  "name": "Alpha 0.60",
-  "version": "0.60.0",
-  "notes": "PixelEase Alpha 0.60: atualizador contra limite do GitHub (429/403) — canal raw sem api.github.com, retry com backoff respeitando Retry-After, cache no-store/cache-bust, espelho jsDelivr e mensagem clara. Leitura real da 0.59 preservada. Prova no PC pendente.",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelease-updates/main/PixelEase_Alpha_0.60_painel.zip",
-  "sha256": "ec7be5419662af8838c57c256a9e1c791e7d0e02b5c9e9559609748068121e96",
-  "size": 3107736,
-  "panelUrl": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelease-updates/main/PixelEase_Alpha_0.60_painel.zip",
-  "panelSha256": "ec7be5419662af8838c57c256a9e1c791e7d0e02b5c9e9559609748068121e96",
-  "panelBytes": 3107736
+  "name": "Alpha 0.61",
+  "version": "0.61.0",
+  "notes": "Legenda modelo: escada importMGT (audio valido -> -1) conferindo a timeline, transform/aparar nao conferidos nomeados sem remover frase. J-cut: desvincula A/V do clone antes do razor e religa pares. Novo: Desfazer ultima acao (apaga so a copia). Organizar preservado. Staging local, nao publicado; prova no host pendente.",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelease-updates/main/PixelEase_Alpha_0.61_painel.zip",
+  "sha256": "f53185ad7cbbd7f74a8c19b932531790323e744abfde30a6c956915daeddf42f",
+  "size": 3111824,
+  "panelUrl": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelease-updates/main/PixelEase_Alpha_0.61_painel.zip",
+  "panelSha256": "f53185ad7cbbd7f74a8c19b932531790323e744abfde30a6c956915daeddf42f",
+  "panelBytes": 3111824
 }
